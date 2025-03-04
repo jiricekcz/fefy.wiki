@@ -1,0 +1,1 @@
+The fefy CLI wiki.
